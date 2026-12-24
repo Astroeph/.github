@@ -43,8 +43,21 @@ and eclipses.
 | C, and anything that can call C | [astroeph-c](https://github.com/Astroeph/astroeph-c) |
 | Data files for 13,200 BC to AD 17,191, and 456 more asteroids | [astroeph-data](https://github.com/Astroeph/astroeph-data) |
 
-The packages are not on npm, PyPI, crates.io and the other registries yet.
-Until then, each repository explains how to build it from source.
+Version 0.1.0 is published:
+
+| Language | Add it with |
+|---|---|
+| Rust | `cargo add astroeph --features embedded` |
+| Node.js | `npm install astroeph-node` |
+| Browsers | `npm install astroeph-wasm` |
+| Python | `pip install astroeph` |
+| PHP | `composer require astroeph/astroeph` |
+| Java, Kotlin | `implementation("com.astroeph:astroeph:0.1.0")` |
+| Android | `implementation("com.astroeph:astroeph-android:0.1.0")` |
+| Dart, Flutter | `dart pub add astroeph` |
+| Swift | `.package(url: "https://github.com/Astroeph/astroeph-swift", from: "0.1.0")` |
+
+C is built from source.
 
 ## What it looks like
 
