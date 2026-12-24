@@ -11,7 +11,9 @@
 
 <p align="center">
   <a href="https://astroeph.com">Website</a> ·
-  <a href="https://astroeph.com/docs">Docs</a> ·
+  <a href="https://astroeph.com/docs/">Docs</a> ·
+  <a href="https://astroeph.com/accuracy/">Accuracy</a> ·
+  <a href="https://astroeph.com/licence/">Licences</a> ·
   <a href="https://github.com/Astroeph/astroeph">Source</a>
 </p>
 
@@ -39,8 +41,10 @@ and eclipses.
 | Dart and Flutter | [astroeph-dart](https://github.com/Astroeph/astroeph-dart) |
 | Swift, for iOS, macOS and Linux | [astroeph-swift](https://github.com/Astroeph/astroeph-swift) |
 | C, and anything that can call C | [astroeph-c](https://github.com/Astroeph/astroeph-c) |
+| Data files for 13,200 BC to AD 17,191, and 456 more asteroids | [astroeph-data](https://github.com/Astroeph/astroeph-data) |
 
 The packages are not on npm, PyPI, crates.io and the other registries yet.
+Until then, each repository explains how to build it from source.
 
 ## What it looks like
 
@@ -78,6 +82,6 @@ How each figure was measured, and what the library cannot do, is in the
 Free under the [GNU AGPL v3](https://github.com/Astroeph/astroeph/blob/main/LICENSE).
 Closed-source products need a
 [commercial licence](https://github.com/Astroeph/astroeph/blob/main/COMMERCIAL.md):
-[ask for one here](https://astroeph.com/#licence-request).
+[ask for one here](https://astroeph.com/licence/).
 
 <sub>Planetary data: NASA JPL DE440 and DE441 (Park et al. 2021). NASA/JPL does not endorse AstroEph.</sub>
